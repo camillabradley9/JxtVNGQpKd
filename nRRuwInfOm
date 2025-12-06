@@ -1,0 +1,11 @@
+```python
+import random
+
+answers = ["Yes", "No", "Maybe", "Ask again later", "Outlook not so good", "Definitely", "Cannot predict now"]
+
+print("Welcome to the magic 8-ball!")
+question = input("Ask me a yes/no question: ")
+
+answer = random.choice(answers)
+print("The magic 8-ball says:", answer)
+```
